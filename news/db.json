@@ -1,0 +1,39 @@
+{
+  "news": [
+    {
+      "title": "My New Bhavani bhav News222",
+      "description": "This news is added using Postman j",
+      "id": "82e2"
+    },
+    {
+      "id": "4fd7",
+      "title": "My New Bhavani bhav News222",
+      "description": "This news is added using Postman"
+    },
+    {
+      "id": "a6fe",
+      "title": "My New Bhavani bhav jhansi",
+      "description": "This news is added using Postman"
+    },
+    {
+      "id": "170b",
+      "title": "fghj",
+      "description": "sdfghj67io"
+    },
+    {
+      "id": "8229",
+      "title": "My New Bhavani bhav jhansi",
+      "description": "This news is added using Postman"
+    },
+    {
+      "id": "3378",
+      "title": "sdfghjkl",
+      "description": "456cvb"
+    },
+    {
+      "id": "90ca",
+      "title": "ddddf",
+      "description": "ed"
+    }
+  ]
+}
